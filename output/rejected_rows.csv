@@ -1,0 +1,7 @@
+row_number,transaction_id,reason
+5,T1005,quantity is not a whole number: two
+7,T1007,missing customer
+11,T1011,"price must be positive, got -357.5"
+13,T1013,unknown status: shipped
+14,T1006,duplicate transaction_id: T1006
+15,T1014,"quantity must be positive, got 0"

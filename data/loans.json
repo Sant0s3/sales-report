@@ -1,0 +1,10 @@
+[
+  {"loan_id": "L1", "member": "Mona", "book": "Python Basics", "days_late": "3", "status": "returned"},
+  {"loan_id": "L2", "member": "Karim", "book": "Data Tools", "days_late": "0", "status": "returned"},
+  {"loan_id": "L3", "member": "Sara", "book": "Clean Code", "days_late": "ten", "status": "borrowed"},
+  {"loan_id": "L4", "member": "", "book": "SQL Guide", "days_late": "2", "status": "returned"},
+  {"loan_id": "L5", "member": "Mona", "book": "Git Pocket", "days_late": "-1", "status": "borrowed"},
+  {"loan_id": "L6", "member": "Omar", "book": "Stats 101", "days_late": "4", "status": "lost"},
+  {"loan_id": "L7", "member": "Karim", "book": "Pandas Tips", "status": "returned"},
+  {"loan_id": "L8", "member": "Salma", "book": "AI Intro", "days_late": "6", "status": "Returned "}
+]

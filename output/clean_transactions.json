@@ -1,0 +1,101 @@
+[
+  {
+    "transaction_id": "T1001",
+    "date": "2025-01-05",
+    "customer_name": "Karim",
+    "city": "Cairo",
+    "product": "Wireless Mouse",
+    "quantity": 2,
+    "unit_price": 220.0,
+    "status": "paid",
+    "line_total": 440.0
+  },
+  {
+    "transaction_id": "T1002",
+    "date": "2025-01-09",
+    "customer_name": "Mona Adel",
+    "city": "Giza",
+    "product": "Headphones",
+    "quantity": 1,
+    "unit_price": 1850.0,
+    "status": "paid",
+    "line_total": 1850.0
+  },
+  {
+    "transaction_id": "T1003",
+    "date": "2025-01-12",
+    "customer_name": "Hana Said",
+    "city": "Cairo",
+    "product": "Wireless Mouse",
+    "quantity": 1,
+    "unit_price": 220.0,
+    "status": "pending",
+    "line_total": 220.0
+  },
+  {
+    "transaction_id": "T1004",
+    "date": "2025-01-18",
+    "customer_name": "Youssef Samir",
+    "city": "Alexandria",
+    "product": "Power Bank",
+    "quantity": 3,
+    "unit_price": 650.5,
+    "status": "paid",
+    "line_total": 1951.5
+  },
+  {
+    "transaction_id": "T1006",
+    "date": "2025-02-03",
+    "customer_name": "Nour Hassan",
+    "city": "Cairo",
+    "product": "Keyboard",
+    "quantity": 2,
+    "unit_price": 975.0,
+    "status": "paid",
+    "line_total": 1950.0
+  },
+  {
+    "transaction_id": "T1008",
+    "date": "2025-02-11",
+    "customer_name": "Ziad Fathy",
+    "city": "Giza",
+    "product": "USB-C Cable",
+    "quantity": 5,
+    "unit_price": 120.0,
+    "status": "paid",
+    "line_total": 600.0
+  },
+  {
+    "transaction_id": "T1009",
+    "date": "2025-02-14",
+    "customer_name": "Youssef Samir",
+    "city": "Giza",
+    "product": "Power Bank",
+    "quantity": 1,
+    "unit_price": 650.5,
+    "status": "refunded",
+    "line_total": 650.5
+  },
+  {
+    "transaction_id": "T1010",
+    "date": "2025-02-20",
+    "customer_name": "Salma Nabil",
+    "city": "Alexandria",
+    "product": "Headphones",
+    "quantity": 2,
+    "unit_price": 1850.0,
+    "status": "paid",
+    "line_total": 3700.0
+  },
+  {
+    "transaction_id": "T1012",
+    "date": "2025-03-02",
+    "customer_name": "Mona Adel",
+    "city": "Cairo",
+    "product": "Phone Case",
+    "quantity": 4,
+    "unit_price": 357.5,
+    "status": "paid",
+    "line_total": 1430.0
+  }
+]

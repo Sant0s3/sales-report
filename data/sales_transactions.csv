@@ -1,0 +1,16 @@
+transaction_id,date,customer_name,city,product,quantity,unit_price,status
+T1001,2025-01-05, Karim ,cairo ,Wireless Mouse,2,EGP 220,Paid
+T1002,2025-01-09,Mona Adel,Giza,Headphones,1,1850.00,paid
+T1003,2025-01-12,Hana Said,Cairo,Wireless Mouse,1,220,pending
+T1004,2025-01-18,Youssef Samir,ALEXANDRIA,Power Bank,3,650.50,PAID
+T1005,2025-01-25,Ahmed Tarek,Cairo,USB-C Cable,two,120.00,paid
+T1006,2025-02-03,Nour Hassan,Cairo,Keyboard,2,975.00,paid
+T1007,2025-02-07,,Giza,Keyboard,1,975.00,paid
+T1008,2025-02-11,Ziad Fathy,giza,USB-C Cable,5,120.00, paid
+T1009,2025-02-14,Youssef Samir,Giza,Power Bank,1,650.50,Refunded
+T1010,2025-02-20,Salma Nabil,Alexandria,Headphones,2,1850.00,Paid
+T1011,2025-02-25,Laila Mahmoud,Alexandria,Phone Case,1,-357.50,paid
+T1012,2025-03-02,Mona Adel,Cairo,Phone Case,4,357.50,paid
+T1013,2025-03-08,Tamer Ezz,Cairo,Headphones,1,1850.00,shipped
+T1006,2025-03-15,Nour Hassan,Cairo,Keyboard,2,975.00,paid
+T1014,2025-03-20,Rana Fouad,Giza,Power Bank,0,650.50,paid
